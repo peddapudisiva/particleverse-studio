@@ -4,7 +4,7 @@
 [![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)](https://reactjs.org/)
 [![Vite](https://img.shields.io/badge/Vite-B73BFE?style=flat&logo=vite&logoColor=FFD62E)](https://vitejs.dev/)
 
-**[🚀 View Live Demo](https://peddapudisiva.github.io/particleverse-studio/)** *(Update this link after deploying)*
+**[🚀 View Live Demo](https://particleverse-studio.vercel.app)**
 
 A beautiful, futuristic, smooth, interactive 3D particle experience that feels like a premium creative tool. 
 
